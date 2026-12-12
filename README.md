@@ -2,7 +2,7 @@
 
 [![NuGet Version](https://img.shields.io/nuget/v/Smplkit.Sdk)](https://www.nuget.org/packages/Smplkit.Sdk) [![Build](https://github.com/smplkit/csharp-sdk/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/smplkit/csharp-sdk/actions) [![Coverage](https://codecov.io/gh/smplkit/csharp-sdk/branch/main/graph/badge.svg)](https://codecov.io/gh/smplkit/csharp-sdk) [![License](https://img.shields.io/github/license/smplkit/csharp-sdk)](LICENSE) [![Docs](https://img.shields.io/badge/docs-docs.smplkit.com-blue)](https://docs.smplkit.com)
 
-The official C# SDK for [smplkit](https://www.smplkit.com) — simple application infrastructure that just works.
+The official C# SDK for [smplkit](https://github.com/smplkit), an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. The SDK talks to a smplkit server that you run yourself; self-hosting docs are coming soon.
 
 ## Installation
 
@@ -354,4 +354,8 @@ Output writes directly to `Console.Error` to avoid interference with the managed
 
 ## License
 
-MIT
+The C# SDK is licensed under the [MIT License](LICENSE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a CLA the first time they open a pull request. Please report security issues privately, as described in [SECURITY.md](https://github.com/smplkit/.github/blob/main/SECURITY.md).
