@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Smplkit.Errors;
 
 namespace Smplkit;

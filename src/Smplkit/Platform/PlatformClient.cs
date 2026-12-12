@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // The Smpl Platform client — cross-cutting CRUD on client.Platform.
 //
 // PlatformClient groups the account-wide configuration resources that aren't

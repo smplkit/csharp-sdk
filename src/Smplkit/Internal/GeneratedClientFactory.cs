@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using System.Collections.Generic;
 using GenApp = Smplkit.Internal.Generated.App;
 using GenAudit = Smplkit.Internal.Generated.Audit;

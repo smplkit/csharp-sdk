@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // The Smpl Audit client.
 //
 // Audit installs no in-process machinery, so a single AuditClient exposes the

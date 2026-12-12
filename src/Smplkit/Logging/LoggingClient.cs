@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // The Smpl Logging client — one unified LoggingClient.
 //
 // Smpl Logging has two surfaces on a single client, mirroring how the config,

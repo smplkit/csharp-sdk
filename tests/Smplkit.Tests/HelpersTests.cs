@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Xunit;
 using InternalHelpers = Smplkit.Internal.Helpers;
 

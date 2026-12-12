@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Smpl Jobs SDK client (client.Jobs on SmplClient, or standalone JobsClient).
 //
 // Unlike Config/Flags/Logging, Jobs installs no in-process machinery — no

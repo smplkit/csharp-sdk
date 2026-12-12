@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Smplkit.Account;
 using Smplkit.Audit;
 using Smplkit.Config;

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+
 """Preprocess OpenAPI 3.1 specs for NSwag compatibility.
 
 Converts `anyOf: [{type: X, ...}, {type: null}]` nullable patterns to

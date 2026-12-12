@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // The Smpl Flags client — one unified FlagsClient.
 //
 // Smpl Flags has two surfaces on a single client, mirroring how the config,

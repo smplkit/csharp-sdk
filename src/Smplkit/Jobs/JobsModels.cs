@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 namespace Smplkit.Jobs;
 
 /// <summary>HTTP verb a job uses when it fires.</summary>

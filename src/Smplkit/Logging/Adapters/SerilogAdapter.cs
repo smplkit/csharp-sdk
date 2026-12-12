@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Serilog.Core;
 using Serilog.Events;
 

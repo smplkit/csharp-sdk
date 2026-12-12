@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+
 # Regenerate client code from OpenAPI specs using NSwag.
 #
 # Prerequisites:

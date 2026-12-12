@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Smplkit.Errors;
 using Smplkit.Internal;
 using GenLogging = Smplkit.Internal.Generated.Logging;

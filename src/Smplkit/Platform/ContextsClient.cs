@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using System.Text.Json;
 using Smplkit.Internal;
 using ContextRegistrationBuffer = Smplkit.Flags.ContextRegistrationBuffer;

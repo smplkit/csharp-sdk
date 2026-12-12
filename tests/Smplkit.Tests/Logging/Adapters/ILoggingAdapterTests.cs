@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 using Moq;
 using Smplkit.Logging.Adapters;
 using Xunit;

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // The Smpl Account client — account-level settings on client.Account.
 //
 // AccountClient exposes the authenticated account's own configuration,
