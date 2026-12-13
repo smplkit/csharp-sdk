@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Setup / cleanup helpers for the Jobs showcase.
 
 using Smplkit.Errors;

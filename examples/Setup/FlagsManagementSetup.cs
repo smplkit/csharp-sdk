@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Setup / cleanup helpers for FlagsManagementShowcase.
 
 using Smplkit;
